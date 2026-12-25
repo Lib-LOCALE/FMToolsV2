@@ -2,7 +2,6 @@
 node_modules
 .DS_Store
 dist
-package-lock.json
 
 # SvelteKit
 .svelte-kit
@@ -10,7 +9,6 @@ build
 
 # Rust / Cargo
 /src-tauri/target
-/src-tauri/Cargo.lock
 /src-tauri/gen
 
 
@@ -42,3 +40,4 @@ run_info.json
 # Reference documents (internal only)
 FM26_*.md
 setup_instructions.md
+check_log.txt

@@ -97,4 +97,3 @@ Based on community research and work by Gilgiltsu, Kinito, and DoctorDim.
 ## Related Projects
 
 - [TomatoTask](https://github.com/Lib-LOCALE/TomatoTask)
-- [NewGAN-Manager-26](https://github.com/Lib-LOCALE/NewGAN-Manager-26)
